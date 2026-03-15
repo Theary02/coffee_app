@@ -24,4 +24,5 @@ class AppText {
     fontWeight: FontWeight.bold,
     color: Colors.white,
   );
+  //static get header => null;
 }

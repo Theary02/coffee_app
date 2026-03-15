@@ -1,6 +1,6 @@
 {
-    "name": "project_coffee",
-    "short_name": "project_coffee",
+    "name": "coffeeApp",
+    "short_name": "coffeeApp",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -1,0 +1,33 @@
+{
+  "name": "project_coffee",
+  "version": "1.0.0",
+  "description": "A new Flutter project.",
+  "main": "server.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+   "start": "node server/server.js",
+  "dev": "nodemon server/server.js"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Theary02/coffee_app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Theary02/coffee_app/issues"
+  },
+  "homepage": "https://github.com/Theary02/coffee_app#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "pg": "^8.18.0"
+  }
+}
